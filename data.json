@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-26",
+  "noticia": {
+    "estado": "Aprobado en general · Dato por confirmar",
+    "titulo": "Senado aprueba en general el proyecto de ley sobre Inteligencia Artificial",
+    "resumen": "La aprobación en general en el Senado permite que el proyecto siga su tramitación, pero todavía no lo convierte en ley vigente ni define su texto final."
+  },
+  "chequeo": "Aprobar en general no es ley: revisa la discusión particular y el acta oficial antes de afirmar si se eliminaron o no los niveles de riesgo.",
+  "concepto": {
+    "nombre": "Aprobación en general vs. en particular",
+    "articulo": "Trámite legislativo · Chile",
+    "texto": "Aprobar en general significa respaldar la idea de legislar. El contenido definitivo artículo por artículo se define recién en la discusión en particular y las indicaciones."
+  },
+  "hechos": [
+    "El Senado aprobó en general el proyecto de ley sobre Inteligencia Artificial (reportado el 22 de diciembre).",
+    "El proyecto sigue en tramitación legislativa y no es ley vigente aún."
+  ],
+  "posturas": [
+    "Diario Financiero informó que la indicación del Ejecutivo para eliminar los niveles de riesgo se revisará en la discusión particular.",
+    "Infobae sostuvo que el texto aprobado ya no contemplaba dichos niveles de riesgo."
+  ],
+  "vacios": [
+    "Falta contrastar directamente el acta y el boletín oficial de la sesión del Senado para zanjar la discrepancia entre ambos medios."
+  ],
+  "fuentes": [
+    {
+      "medio": "Diario Financiero (DF)",
+      "alcance": "Indica que la eliminación de niveles de riesgo se verá en discusión particular",
+      "url": "https://www.df.cl"
+    },
+    {
+      "medio": "Infobae",
+      "alcance": "Sostiene que el texto aprobado ya no tenía niveles de riesgo",
+      "url": "https://www.infobae.com"
+    },
+    {
+      "medio": "Tramitación oficial (Senado / BCN)",
+      "alcance": "Fuente primaria pendiente de revisión para confirmar el texto exacto",
+      "url": "https://www.senado.cl"
+    }
+  ]
+}
