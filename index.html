@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Radar Político — Desglose y Fuentes</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171b22;
+      --muted: #9aa4b2;
+      --text: #eef2f6;
+      --border: #272e3a;
+      --accent: #7aa2f7;
+      --warn: #e0af68;
+      --ok: #9ece6a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 1.25rem; margin: 0; }
+    .date { color: var(--muted); font-size: 0.9rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(122, 162, 247, 0.16);
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .badge.warn {
+      background: rgba(224, 175, 104, 0.18);
+      color: var(--warn);
+    }
+    .badge.ok {
+      background: rgba(158, 206, 106, 0.18);
+      color: var(--ok);
+    }
+    h2 { font-size: 1.1rem; margin: 0 0 8px; }
+    h3 { font-size: 0.95rem; margin: 14px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    p { margin: 0 0 10px; }
+    ul { margin: 6px 0 0; padding-left: 18px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); word-break: break-word; }
+    .stale {
+      border-color: var(--warn);
+      background: rgba(224, 175, 104, 0.12);
+      color: var(--warn);
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+    }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Radar Político</h1>
+      <div class="date" id="fecha">Cargando…</div>
+    </header>
+
+    <div id="alerta" class="stale" style="display:none;"></div>
+
+    <section class="card">
+      <div class="badge" id="estado">Estado</div>
+      <h2 id="titulo">Cargando noticia…</h2>
+      <p id="resumen"></p>
+      <h3>Chequeo rápido</h3>
+      <p id="chequeo"></p>
+    </section>
+
+    <section class="card" id="sec-analisis" style="display:none;">
+      <h3>Hechos, debate y vacíos</h3>
+      <div
